@@ -2859,6 +2859,16 @@ img {
   text-align: center;
 }
 
+
+.wedding-rings-ornament {
+  width: 80%;
+  max-width: 360px;
+  margin: 0 auto 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 .wedding-rings-ornament svg {
   display: block;
   width: 100%;
