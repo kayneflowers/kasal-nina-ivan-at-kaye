@@ -3694,3 +3694,24 @@ img {
     padding-bottom: 8px !important;
   }
 }
+
+/* =====================================
+   PAGE 3 — PARAGRAPH TYPOGRAPHY
+   MATCH PAGE 2 LOVE STORY
+===================================== */
+
+#page3 .fun-fact p {
+  font-family: "Libre Baskerville", Georgia, serif !important;
+  font-size: 14px !important;
+  line-height: 1.8 !important;
+  text-align: justify !important;
+  margin: 0 !important;
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+  #page3 .fun-fact p {
+    font-size: 12px !important;
+    line-height: 1.8 !important;
+  }
+}
