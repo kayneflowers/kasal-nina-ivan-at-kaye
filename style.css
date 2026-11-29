@@ -3701,3 +3701,9 @@ img {
   content: none !important;
   display: none !important;
 }
+
+/* PAGE 4 — SINGLE THICK LINE BEFORE FOOTER */
+
+#page4 .entourage-column > .entourage-group:last-of-type {
+  border-bottom: 2px solid var(--line) !important;
+}
