@@ -3702,4 +3702,12 @@ img {
   display: none !important;
 }
 
-4
+/* PAGE 4 — FOOTER TOP BORDER */
+
+#page4 .entourage-column .entourage-footer {
+  display: block !important;
+  border: none !important;
+  border-top: 2px solid #b8a994 !important;
+  margin: 12px 0 0 !important;
+  padding: 12px 0 10px !important;
+}
