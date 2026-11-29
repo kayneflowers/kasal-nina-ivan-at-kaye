@@ -3377,15 +3377,17 @@ img {
   line-height: 1.1;
 }
 
+/* PAGE 1 — EXTRA SMALL WEDDING RINGS */
+
 #page1 .wedding-rings-graphic {
   display: block;
-  width: 90px;
+  width: 65px;
   max-width: 100%;
-  margin: -2px auto -8px;
+  margin: -5px auto -15px;
   line-height: 0;
 }
 
-#page1 .couple-title svg {
+#page1 .wedding-rings-graphic svg {
   display: block;
   width: 100%;
   height: auto;
