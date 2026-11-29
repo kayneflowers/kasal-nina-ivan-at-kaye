@@ -3300,7 +3300,7 @@ img {
   letter-spacing: 0.04em;
   line-height: 1.3;
   text-align: center;
-  margin: 8px auto;
+  margin: 10px auto;
 }
 
 /* EXTRA SMALL MOBILE */
@@ -3318,4 +3318,22 @@ img {
     font-size: 9px;
     letter-spacing: 0;
   }
+}
+
+/* =====================================
+   PAGE 1 — CLOSING TEXT FONT SIZE
+===================================== */
+
+#page1 .closing-quote {
+  font-size: 12px !important;
+}
+
+#page1 .bottom-headline {
+  font-size: 8px !important;
+  letter-spacing: 0 !important;
+}
+
+#page1 .front-footer {
+  font-size: 10px !important;
+  letter-spacing: 0 !important;
 }
