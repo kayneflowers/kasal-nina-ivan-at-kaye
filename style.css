@@ -3423,21 +3423,34 @@ img {
 
 
 /* =====================================
-   PAGE 2 — STORY PARAGRAPH FONT SIZE
-   FINAL RESPONSIVE VERSION
+   PAGE 2 — STORY PARAGRAPH SPACING
 ===================================== */
 
 /* DESKTOP */
 #page2 .story-main p:not(.article-category) {
   font-size: 14px !important;
-  line-height: 1.6 !important;
+  line-height: 1.8 !important;
+  margin: 8px 0 16px !important;
+}
+
+/* EVENT TITLE */
+#page2 .story-main .article-category {
+  margin: 15px 0 3px !important;
+  line-height: 1.3 !important;
 }
 
 /* MOBILE */
 @media (max-width: 650px) {
-  #page2 .story-main p:not(.article-category) {
-    font-size: 13px !important;
-    line-height: 1.6 !important;
-  }
-}
 
+  #page2 .story-main p:not(.article-category) {
+    font-size: 12px !important;
+    line-height: 1.8 !important;
+    margin: 7px 0 17px !important;
+  }
+
+  #page2 .story-main .article-category {
+    margin: 13px 0 3px !important;
+    line-height: 1.3 !important;
+  }
+
+}
