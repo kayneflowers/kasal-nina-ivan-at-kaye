@@ -3245,12 +3245,9 @@ img {
   line-height: 1.1;
 }
 
-/* PAGE 1 — INTRO TEXT: 3 LINES */
-#page1 .intro {
-  max-width: 600px;
-  margin: 14px auto;
-  font-size: 15px;
-  line-height: 1.4;
-  text-align: center;
-  text-wrap: balance;
-}
+<p class="intro">
+  Pagkaraan ng anim na taon ng pagmamahalan, tawanan,<br>
+  at mga alaalang pinagsaluhan, handa na sina Kaye at Ivan<br>
+  na simulan ang kanilang bagong kabanata bilang mag-asawa.
+</p>
+
