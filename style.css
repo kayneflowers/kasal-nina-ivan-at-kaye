@@ -3019,3 +3019,39 @@ img {
   font-weight: 400 !important;
   font-style: italic !important;
 }
+
+/* =====================================
+   PAGE 2 — HEADLINE FONT ADJUSTMENTS
+===================================== */
+
+/* BALITA NGAYON! */
+#page2 .page-headline {
+  font-size: clamp(29px, 6vw, 48px);
+}
+
+/* Ang Tagpuan! */
+#page2 .script-headline {
+  font-size: clamp(32px, 6vw, 48px);
+}
+
+/* ANG Kabuo-an NG AMING Pag-iibigan */
+#page2 .story-main h2 {
+  font-size: clamp(22px, 4.5vw, 32px);
+}
+
+/* MOBILE ADJUSTMENT */
+@media (max-width: 650px) {
+
+  #page2 .page-headline {
+    font-size: 34px;
+  }
+
+  #page2 .script-headline {
+    font-size: 36px;
+  }
+
+  #page2 .story-main h2 {
+    font-size: 25px;
+  }
+
+}
