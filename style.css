@@ -3334,7 +3334,7 @@ img {
   font-size: clamp(38px, 7vw, 58px);
   font-weight: normal;
   line-height: 0.9;
-  letter-spacing: -0.02em;
+  letter-spacing: 1.5px;
   white-space: nowrap;
 }
 
