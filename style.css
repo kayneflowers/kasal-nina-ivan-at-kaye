@@ -3468,3 +3468,8 @@ img {
   text-align: center !important;
 }
 
+/* PAGE 3 — FUN FACTS SUBTITLE */
+#page3 .fun-facts-subtitle {
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+}
