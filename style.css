@@ -3651,15 +3651,26 @@ img {
   letter-spacing: 0 !important;
 }
 
+/* PAGE 4 — REMOVE EXTRA LINES BEFORE FOOTER */
+
+#page4 .entourage-group:last-of-type {
+  border-bottom: none !important;
+}
+
 /* =====================================
-   PAGE 4 — ENTOURAGE FOOTER
-   MATCH PAGE 2 & 3 SPACING
+   PAGE 4 — FINAL ENTOURAGE FOOTER
 ===================================== */
 
+#page4 .entourage-group:last-of-type {
+  border-bottom: none !important;
+}
+
 #page4 .entourage-footer {
+  display: block !important;
+  box-shadow: inset 0 2px 0 #b8a994 !important;
   border: none !important;
-  margin: 0 !important;
-  padding: 7px 0 10px !important;
+  margin: 12px 0 0 !important;
+  padding: 12px 0 10px !important;
   color: var(--rust) !important;
   font-family: "Montserrat", sans-serif !important;
   font-size: 8px !important;
@@ -3678,36 +3689,8 @@ img {
   line-height: inherit !important;
 }
 
-/* PAGE 4 — REDUCE BOTTOM SPACE ON MOBILE */
 @media (max-width: 650px) {
   #page4.paper-page {
     padding-bottom: 8px !important;
   }
-}
-
-/* PAGE 4 — REMOVE EXTRA LINES BEFORE FOOTER */
-
-#page4 .entourage-group:last-of-type {
-  border-bottom: none !important;
-}
-
-#page4 .entourage-footer {
-  border: none !important;
-  background: none !important;
-}
-
-#page4 .entourage-footer::before,
-#page4 .entourage-footer::after {
-  content: none !important;
-  display: none !important;
-}
-
-/* PAGE 4 — FOOTER TOP BORDER */
-
-#page4 .entourage-column .entourage-footer {
-  display: block !important;
-  border: none !important;
-  border-top: 2px solid #b8a994 !important;
-  margin: 12px 0 0 !important;
-  padding: 12px 0 10px !important;
 }
