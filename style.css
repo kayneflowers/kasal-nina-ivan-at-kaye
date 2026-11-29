@@ -3091,3 +3091,97 @@ img {
 .wedding-countdown .countdown-item small {
   font-size: 10px !important;
 }
+
+/* =====================================
+   PAGE 2 — NEWSPAPER TYPOGRAPHY
+   REFERENCE FONT STYLE
+===================================== */
+
+/* BALITA NGAYON! */
+#page2 .page-headline {
+  font-family: "Anton", sans-serif !important;
+  font-size: clamp(34px, 7vw, 58px);
+  font-weight: 400;
+  letter-spacing: -1px;
+  line-height: 1;
+  color: #17120f;
+  text-transform: uppercase;
+  margin: 22px 0 0;
+}
+
+/* ANG TAGPUAN! */
+#page2 .script-headline {
+  font-family: "Ballet", cursive !important;
+  font-size: clamp(43px, 8vw, 65px);
+  font-weight: 400;
+  line-height: 1;
+  color: #17120f;
+  margin: -5px 0 25px;
+}
+
+/* LOVE STORY TITLE */
+#page2 .love-story-headline {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  column-gap: 7px;
+  row-gap: 0;
+  margin: 20px auto;
+  color: #17120f;
+  text-align: center;
+  line-height: 1;
+}
+
+/* ANG, NG, AMING */
+#page2 .love-story-headline .love-word-ang,
+#page2 .love-story-headline .love-word-ng,
+#page2 .love-story-headline .love-word-aming {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(25px, 4.5vw, 38px);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* Kabuo-an */
+#page2 .love-story-headline .love-word-kabuoan {
+  font-family: "Ballet", cursive;
+  font-size: clamp(34px, 5.5vw, 48px);
+  font-weight: 400;
+}
+
+/* Pag-iibigan */
+#page2 .love-story-headline .love-word-pagibig {
+  font-family: "Ballet", cursive;
+  font-size: clamp(34px, 5.5vw, 48px);
+  font-weight: 400;
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+
+  #page2 .page-headline {
+    font-size: 36px;
+  }
+
+  #page2 .script-headline {
+    font-size: 46px;
+  }
+
+  #page2 .love-story-headline {
+    column-gap: 5px;
+    row-gap: 2px;
+  }
+
+  #page2 .love-story-headline .love-word-ang,
+  #page2 .love-story-headline .love-word-ng,
+  #page2 .love-story-headline .love-word-aming {
+    font-size: 25px;
+  }
+
+  #page2 .love-story-headline .love-word-kabuoan,
+  #page2 .love-story-headline .love-word-pagibig {
+    font-size: 35px;
+  }
+
+}
