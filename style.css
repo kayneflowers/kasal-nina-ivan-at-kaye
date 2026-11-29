@@ -3618,3 +3618,9 @@ img {
     line-height: 1.4 !important;
   }
 }
+
+/* PAGE 4 — LESS SPACE ABOVE ENTOURAGE TITLE */
+
+#page4 .entourage-title {
+  margin-top: 10px !important;
+}
