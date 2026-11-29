@@ -3383,3 +3383,19 @@ img {
   height: auto;
   margin: 0 auto;
 }
+
+/* PAGE 1 — ENLARGE INDIVIDUAL COUPLE PHOTOS */
+
+#page1 .couple-announcement {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 2.5fr) minmax(0, 1.2fr);
+  gap: 6px;
+}
+
+#page1 .side-photo {
+  width: 100%;
+  height: clamp(115px, 34vw, 145px);
+  max-height: none;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center;
+}
