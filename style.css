@@ -2868,3 +2868,121 @@ img {
   height: auto;
 }
 
+/* =====================================
+   WEDDING COUNTDOWN
+   COMPACT VINTAGE DESIGN
+===================================== */
+
+.wedding-countdown {
+  position: relative;
+  width: 94%;
+  max-width: 620px;
+  margin: 20px auto;
+  padding: 17px 12px;
+  background: #f8f1e5;
+  border: 3px double var(--rust);
+  outline: 1px solid var(--line);
+  outline-offset: -7px;
+  text-align: center;
+}
+
+.wedding-countdown h2 {
+  margin: 0;
+  color: var(--brown);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(16px, 3.5vw, 22px);
+  font-weight: 700;
+  letter-spacing: 1px;
+  line-height: 1.3;
+}
+
+.countdown-subtitle {
+  margin: 3px 0 8px;
+  color: var(--rust);
+  font-family: "Montserrat", sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.countdown-decoration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 8px auto 13px;
+  color: var(--rust);
+}
+
+.countdown-decoration span:first-child,
+.countdown-decoration span:last-child {
+  width: 65px;
+  height: 1px;
+  background: var(--rust);
+}
+
+.countdown-decoration span:nth-child(2) {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.countdown-timer {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 7px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.countdown-item {
+  min-width: 0;
+  padding: 9px 3px;
+  background: #f3dfc2;
+  border-radius: 6px;
+}
+
+.countdown-item span {
+  display: block;
+  color: var(--brown);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(21px, 4.5vw, 30px);
+  font-weight: 700;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.countdown-item small {
+  display: block;
+  margin-top: 3px;
+  color: var(--brown);
+  font-family: "Montserrat", sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+/* MOBILE */
+
+@media (max-width: 380px) {
+
+  .wedding-countdown {
+    width: 96%;
+    padding: 15px 9px;
+  }
+
+  .countdown-timer {
+    gap: 5px;
+  }
+
+  .countdown-item {
+    padding: 8px 2px;
+  }
+
+  .countdown-item span {
+    font-size: 20px;
+  }
+
+  .countdown-item small {
+    font-size: 8px;
+  }
+
+}
