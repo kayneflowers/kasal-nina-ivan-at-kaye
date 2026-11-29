@@ -3423,16 +3423,10 @@ img {
 
 /* =====================================
    PAGE 2 — STORY PARAGRAPH FONT SIZE
+   FINAL OVERRIDE
 ===================================== */
 
 #page2 .story-main p:not(.article-category) {
-  font-size: 17px;
-  line-height: 1.65;
-}
-
-@media (max-width: 650px) {
-  #page2 .story-main p:not(.article-category) {
-    font-size: 16px;
-    line-height: 1.65;
-  }
+  font-size: 15px !important;
+  line-height: 1.55 !important;
 }
