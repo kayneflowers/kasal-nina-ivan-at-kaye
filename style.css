@@ -3546,3 +3546,20 @@ img {
   margin-top: 10px;
   margin-bottom: 0;
 }
+
+/* =====================================
+   PAGE 3 — FINAL FUN FACTS FONT SIZE
+===================================== */
+
+/* DESCRIPTION */
+#page3 .fun-fact p {
+  font-size: 14px !important;
+  line-height: 1.55 !important;
+  margin: 0 !important;
+}
+
+/* HEADING */
+#page3 .fun-fact h2 {
+  font-size: 11px !important;
+  line-height: 1.4 !important;
+}
