@@ -3420,3 +3420,19 @@ img {
     line-height: 1.7;
   }
 }
+
+/* =====================================
+   PAGE 2 — STORY PARAGRAPH FONT SIZE
+===================================== */
+
+#page2 .story-main p:not(.article-category) {
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+@media (max-width: 650px) {
+  #page2 .story-main p:not(.article-category) {
+    font-size: 16px;
+    line-height: 1.65;
+  }
+}
