@@ -3463,3 +3463,22 @@ img {
   margin-top: -4px !important;
   line-height: 1 !important;
 }
+
+/* =====================================
+   PAGE 1 — WEDDING RINGS WITH LEAFY BRANCHES
+===================================== */
+
+#page1 .wedding-rings-graphic {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  margin: 5px auto 8px;
+  color: var(--rust);
+  line-height: 0;
+}
+
+#page1 .wedding-rings-graphic svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
