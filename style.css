@@ -3369,11 +3369,25 @@ img {
   line-height: 1.1;
 }
 
-/* SMALL WEDDING RINGS */
+/* PAGE 1 — SMALL WEDDING RINGS AND TIGHT SPACING */
+
+#page1 .couple-title p {
+  margin: 0;
+  padding: 0;
+  line-height: 1.1;
+}
+
+#page1 .wedding-rings-graphic {
+  display: block;
+  width: 90px;
+  max-width: 100%;
+  margin: -2px auto -8px;
+  line-height: 0;
+}
+
 #page1 .couple-title svg {
   display: block;
-  width: 180px;
-  max-width: 100%;
+  width: 100%;
   height: auto;
   margin: 0 auto;
 }
