@@ -3416,3 +3416,36 @@ img {
   font-size: 13px !important;
   letter-spacing: 2.5px;
 }
+
+/* =====================================
+   COUPLE ANNOUNCEMENT
+   BALANCED PHOTOS AND NAMES
+===================================== */
+
+#page1 .couple-announcement {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 2.8fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: 8px;
+}
+
+#page1 .side-photo {
+  width: 100%;
+  height: 130px;
+  max-height: none;
+  object-fit: cover;
+}
+
+#page1 .couple-title h2 {
+  font-size: clamp(48px, 9vw, 58px) !important;
+  line-height: 0.9 !important;
+  white-space: nowrap;
+  margin: 0 0 2px !important;
+}
+
+#page1 .couple-title p {
+  margin: 0 !important;
+  line-height: 1.05 !important;
+  font-size: 13px !important;
+  letter-spacing: 2.5px;
+}
