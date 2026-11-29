@@ -3624,3 +3624,13 @@ img {
 #page4 .entourage-title {
   margin-top: 5px !important;
 }
+
+/* PAGE 4 — ENTOURAGE TITLE FONT */
+
+#page4 .entourage-title {
+  font-family: "Bodoni Moda", serif !important;
+  font-size: clamp(32px, 5vw, 43px) !important;
+  font-weight: 800 !important;
+  letter-spacing: 1px;
+  text-align: center;
+}
