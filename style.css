@@ -3366,13 +3366,18 @@ img {
   margin: 0 3px;
 }
 
+
 /* =====================================
    TAN HARMONI — COUPLE NAMES
+   LARGER FONT SIZE
 ===================================== */
 
 .couple-title h2 {
   font-family: "TanHarmoni", serif !important;
+  font-size: clamp(36px, 9vw, 50px) !important;
   font-weight: normal;
+  line-height: 1;
+  white-space: nowrap;
 }
 
 .couple-title h2 span {
@@ -3380,3 +3385,4 @@ img {
   font-size: 0.58em;
   font-weight: 600;
 }
+
