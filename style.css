@@ -3486,10 +3486,17 @@ img {
 /* PAGE 1 — SQUARE SIDE PHOTOS */
 
 #page1 .side-photo {
+  display: block;
   width: 100%;
-  aspect-ratio: 1 / 1;
-  height: auto;
+  height: clamp(110px, 32vw, 180px);
   max-height: none;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
   object-position: center;
+}
+
+@media (min-width: 651px) {
+  #page1 .side-photo {
+    height: clamp(140px, 20vw, 220px);
+  }
 }
