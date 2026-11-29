@@ -603,3 +603,74 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
 });
+
+/* =====================================
+   WEDDING COUNTDOWN TIMER
+   DECEMBER 28, 2026 — 2:00 PM
+===================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const weddingDate = new Date(
+    "2026-12-28T14:00:00+08:00"
+  ).getTime();
+
+  const daysElement = document.getElementById("countdown-days");
+  const hoursElement = document.getElementById("countdown-hours");
+  const minutesElement = document.getElementById("countdown-minutes");
+  const secondsElement = document.getElementById("countdown-seconds");
+
+  if (
+    !daysElement ||
+    !hoursElement ||
+    !minutesElement ||
+    !secondsElement
+  ) return;
+
+  function updateCountdown() {
+
+    const now = Date.now();
+    const distance = weddingDate - now;
+
+    if (distance <= 0) {
+
+      daysElement.textContent = "00";
+      hoursElement.textContent = "00";
+      minutesElement.textContent = "00";
+      secondsElement.textContent = "00";
+
+      clearInterval(countdownInterval);
+      return;
+    }
+
+    const days = Math.floor(
+      distance / (1000 * 60 * 60 * 24)
+    );
+
+    const hours = Math.floor(
+      (distance / (1000 * 60 * 60)) % 24
+    );
+
+    const minutes = Math.floor(
+      (distance / (1000 * 60)) % 60
+    );
+
+    const seconds = Math.floor(
+      (distance / 1000) % 60
+    );
+
+    daysElement.textContent = days;
+    hoursElement.textContent = String(hours).padStart(2, "0");
+    minutesElement.textContent = String(minutes).padStart(2, "0");
+    secondsElement.textContent = String(seconds).padStart(2, "0");
+
+  }
+
+  updateCountdown();
+
+  const countdownInterval = setInterval(
+    updateCountdown,
+    1000
+  );
+
+});
