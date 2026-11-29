@@ -3653,22 +3653,27 @@ img {
 
 /* =====================================
    PAGE 4 — ENTOURAGE FOOTER
-   ONE LINE — SMALL FONT
+   FINAL SPACING — SINGLE DOUBLE LINE
 ===================================== */
 
-#page4 .entourage-footer,
-#page4 .entourage-footer p {
-  display: block !important;
-  width: 100% !important;
+#page4 .entourage-footer {
+  border-top: none !important;
+  padding: 8px 0 0 !important;
   margin: 0 !important;
-  padding: 20px 0 !important;
-  border-top: 3px double var(--line);
-  color: var(--rust) !important;
-  font-family: "Montserrat", sans-serif !important;
+  color: var(--rust);
+  font-family: "Montserrat", sans-serif;
   font-size: 8px !important;
-  font-weight: 700 !important;
-  letter-spacing: 1px !important;
-  line-height: 1.4 !important;
-  text-align: center !important;
-  white-space: nowrap !important;
+  font-weight: 700;
+  letter-spacing: 1px;
+  line-height: 1.2 !important;
+  text-align: center;
+  white-space: nowrap;
+}
+
+#page4 .entourage-footer p {
+  border: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: inherit !important;
+  line-height: inherit !important;
 }
