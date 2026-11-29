@@ -3365,3 +3365,18 @@ img {
   vertical-align: middle;
   margin: 0 3px;
 }
+
+/* =====================================
+   TAN HARMONI — COUPLE NAMES
+===================================== */
+
+.couple-title h2 {
+  font-family: "TanHarmoni", serif !important;
+  font-weight: normal;
+}
+
+.couple-title h2 span {
+  font-family: "Montserrat", sans-serif !important;
+  font-size: 0.58em;
+  font-weight: 600;
+}
