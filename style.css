@@ -3328,7 +3328,7 @@ img {
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 2.8fr) minmax(0, 1.05fr);
   align-items: center;
-  gap: 8px;
+  gap: 3px;
   padding: 8px 0;
 }
 
