@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@700;800&family=Montserrat:wght@600;700&display=swap');
+
 /* ENGRAVERS OLD ENGLISH FONT */
 
 @font-face {
@@ -3336,4 +3338,23 @@ img {
 #page1 .front-footer {
   font-size: 10px !important;
   letter-spacing: 0 !important;
+}
+
+/* =====================================
+   COUPLE TITLE — IVAN at KAYE
+===================================== */
+
+.couple-title h2 {
+  font-family: "Bodoni Moda", serif !important;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.couple-title h2 span {
+  font-family: "Montserrat", sans-serif !important;
+  font-size: 0.58em;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  vertical-align: middle;
+  margin: 0 3px;
 }
