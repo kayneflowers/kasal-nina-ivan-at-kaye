@@ -3386,3 +3386,33 @@ img {
   font-weight: 600;
 }
 
+/* =====================================
+   COUPLE ANNOUNCEMENT
+   BIG TAN HARMONI + TIGHT SPACING
+===================================== */
+
+.couple-title h2 {
+  font-family: "TanHarmoni", serif !important;
+  font-size: clamp(52px, 10vw, 66px) !important;
+  font-weight: normal !important;
+  line-height: 0.9 !important;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  margin: 0 0 2px !important;
+}
+
+.couple-title h2 span {
+  font-family: "Montserrat", sans-serif !important;
+  font-size: 0.42em !important;
+  font-weight: 600 !important;
+  vertical-align: middle;
+  margin: 0 2px;
+}
+
+.couple-title p {
+  margin: 0 !important;
+  padding: 0;
+  line-height: 1.05 !important;
+  font-size: 13px !important;
+  letter-spacing: 2.5px;
+}
