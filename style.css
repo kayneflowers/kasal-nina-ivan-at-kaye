@@ -3484,3 +3484,8 @@ img {
   letter-spacing: 0.3px;
 }
 
+/* SLIGHTLY SMALLER FUN FACTS DESCRIPTION */
+
+.fun-fact p {
+  font-size: 0.95em;
+}
