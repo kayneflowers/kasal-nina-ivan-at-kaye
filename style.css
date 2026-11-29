@@ -3508,3 +3508,40 @@ img {
   height: auto;
   object-fit: cover;
 }
+
+/* =====================================
+   PAGE 3 — FUN FACTS SPACING
+===================================== */
+
+/* Header kicker */
+.fun-facts-kicker {
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+/* Main title and script title */
+.fun-facts-title {
+  line-height: 1.05;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+/* Heart divider */
+.fun-facts-divider {
+  margin-top: 8px;
+  margin-bottom: 10px;
+  line-height: 1;
+}
+
+/* Couple photo */
+.fun-facts-photo {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+/* Subtitle below photo */
+.fun-facts-subtitle {
+  line-height: 1.3;
+  margin-top: 10px;
+  margin-bottom: 0;
+}
