@@ -3484,10 +3484,11 @@ img {
   letter-spacing: 0.3px;
 }
 
-/* FUN FACTS DESCRIPTION TEXT */
+/* FUN FACTS DESCRIPTION */
 
 .fun-fact p {
   font-size: 0.85em;
+  line-height: 1.5;
 }
 
 /* FUN FACTS COUPLE PHOTO */
