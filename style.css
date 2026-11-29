@@ -3634,3 +3634,12 @@ img {
   letter-spacing: 1px;
   text-align: center;
 }
+
+/* PAGE 4 — FORCE BODONI MODA FONT */
+
+#page4 h2.entourage-title {
+  font-family: "Bodoni Moda", serif !important;
+  font-size: 43px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0 !important;
+}
