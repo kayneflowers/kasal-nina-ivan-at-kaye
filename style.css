@@ -3055,3 +3055,39 @@ img {
   }
 
 }
+
+/* =====================================
+   WEDDING COUNTDOWN — COMPACT SIZE
+===================================== */
+
+.wedding-countdown {
+  width: 88% !important;
+  max-width: 560px !important;
+  margin: 16px auto !important;
+  padding: 13px 10px !important;
+}
+
+.wedding-countdown h2 {
+  font-size: 18px !important;
+}
+
+.wedding-countdown .countdown-subtitle {
+  font-size: 9px !important;
+  margin-bottom: 6px !important;
+}
+
+.wedding-countdown .countdown-decoration {
+  margin: 6px auto 10px !important;
+}
+
+.wedding-countdown .countdown-item {
+  padding: 7px 3px !important;
+}
+
+.wedding-countdown .countdown-item span {
+  font-size: 25px !important;
+}
+
+.wedding-countdown .countdown-item small {
+  font-size: 10px !important;
+}
