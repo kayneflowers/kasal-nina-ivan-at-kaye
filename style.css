@@ -3473,3 +3473,12 @@ img {
   font-size: 13px !important;
   line-height: 1.5 !important;
 }
+
+/* PAGE 3 — CLEAR AND READABLE FUN FACT HEADINGS */
+#page3 .fun-fact h2 {
+  font-family: "Montserrat", sans-serif !important;
+  font-weight: 700 !important;
+  font-size: 16px !important;
+  line-height: 1.4 !important;
+  letter-spacing: 0.3px;
+}
