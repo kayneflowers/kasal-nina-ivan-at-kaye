@@ -2848,15 +2848,14 @@ img {
   text-align: center;
 }
 
-
 /* =====================================
    WELCOME — WEDDING RINGS ORNAMENT
-   SMALLER GRAPHIC SIZE
+   FINAL SIZE ADJUSTMENT
 ===================================== */
 
 .wedding-rings-ornament {
-  width: 65%;
-  max-width: 290px;
+  width: 55%;
+  max-width: 250px;
   margin: 0 auto 28px;
   display: flex;
   justify-content: center;
