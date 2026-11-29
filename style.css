@@ -3482,3 +3482,14 @@ img {
   width: 100%;
   height: auto;
 }
+
+/* PAGE 1 — SQUARE SIDE PHOTOS */
+
+#page1 .side-photo {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  max-height: none;
+  object-fit: cover;
+  object-position: center;
+}
