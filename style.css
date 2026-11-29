@@ -3449,3 +3449,17 @@ img {
   font-size: 13px !important;
   letter-spacing: 2.5px;
 }
+
+/* =====================================
+   PAGE 1 — CLOSER COUPLE TITLE SPACING
+===================================== */
+
+#page1 .couple-title h2 {
+  line-height: 0.82 !important;
+  margin-bottom: 0 !important;
+}
+
+#page1 .couple-title p {
+  margin-top: -4px !important;
+  line-height: 1 !important;
+}
