@@ -1,4 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@700;800&family=Montserrat:wght@600;700&display=swap');
+@font-face {
+  font-family: "TanHarmoni";
+  src: url("./fonts/TAN-Harmoni-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
 
 /* ENGRAVERS OLD ENGLISH FONT */
 
