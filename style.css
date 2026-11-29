@@ -3455,9 +3455,16 @@ img {
 
 }
 
-/* PAGE 2 — BOTTOM CAPTION */
-#page2 .page-bottom-line {
-  font-size: 10px !important;
-  white-space: nowrap;
-  letter-spacing: 0.5px;
+/* PAGE 2 — BOTTOM CAPTION: ONE LINE */
+.page-bottom-line {
+  display: block !important;
+  width: 100% !important;
+  font-family: "Montserrat", sans-serif !important;
+  font-size: 8px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0 !important;
+  word-spacing: 0 !important;
+  white-space: nowrap !important;
+  text-align: center !important;
 }
+
