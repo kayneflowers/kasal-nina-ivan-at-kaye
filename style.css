@@ -3199,3 +3199,41 @@ img {
   }
 
 }
+
+/* =====================================
+   PAGE 1 — COMPACT HEADER SPACING
+===================================== */
+
+/* ESPESYAL NA EDISYON */
+#page1 .edition {
+  margin: 10px 0;
+}
+
+/* TALAAN NG PAG-IBIG */
+#page1 .masthead {
+  margin: 12px 0;
+  line-height: 1.05;
+}
+
+/* DOUBLE LINE */
+#page1 .double-line {
+  margin: 12px 0;
+}
+
+/* NAGBABAGANG BALITA */
+#page1 .breaking {
+  margin: 12px 0 5px;
+  line-height: 1.1;
+}
+
+/* DECORATIVE ORNAMENT */
+#page1 .ornament-line {
+  margin: 5px 0;
+  line-height: 1;
+}
+
+/* MAIN HEADLINE */
+#page1 .main-subtitle {
+  margin: 8px 0;
+  line-height: 1.15;
+}
