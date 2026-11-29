@@ -3684,3 +3684,20 @@ img {
     padding-bottom: 8px !important;
   }
 }
+
+/* PAGE 4 — REMOVE EXTRA LINES BEFORE FOOTER */
+
+#page4 .entourage-group:last-of-type {
+  border-bottom: none !important;
+}
+
+#page4 .entourage-footer {
+  border: none !important;
+  background: none !important;
+}
+
+#page4 .entourage-footer::before,
+#page4 .entourage-footer::after {
+  content: none !important;
+  display: none !important;
+}
