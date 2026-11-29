@@ -2987,32 +2987,35 @@ img {
 
 }
 
+
 /* =====================================
-   COUNTDOWN — CLASSIC ELEGANT FONT
+   COUNTDOWN — CLASSIC ELEGANT STYLE
 ===================================== */
 
 .wedding-countdown h2 {
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: clamp(17px, 3.5vw, 22px);
-  font-weight: 500;
-  letter-spacing: 1px;
+  font-family: "Playfair Display", Georgia, serif !important;
+  font-size: 21px !important;
+  font-weight: 400 !important;
+  font-style: italic !important;
+  letter-spacing: 0 !important;
 }
 
-.countdown-subtitle {
-  font-family: "Montserrat", sans-serif;
-  font-size: 10px;
-  letter-spacing: 2px;
+.wedding-countdown .countdown-subtitle {
+  font-family: "Montserrat", sans-serif !important;
+  font-weight: 500 !important;
+  letter-spacing: 2px !important;
 }
 
-.countdown-item span {
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: clamp(23px, 4.5vw, 30px);
-  font-weight: 500;
+.wedding-countdown .countdown-item span {
+  font-family: "Playfair Display", Georgia, serif !important;
+  font-size: 29px !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
 }
 
-.countdown-item small {
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: 11px;
-  font-style: italic;
-  font-weight: 400;
+.wedding-countdown .countdown-item small {
+  font-family: "Playfair Display", Georgia, serif !important;
+  font-size: 11px !important;
+  font-weight: 400 !important;
+  font-style: italic !important;
 }
