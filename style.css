@@ -3489,3 +3489,22 @@ img {
 .fun-fact p {
   font-size: 0.90em;
 }
+
+/* FUN FACTS COUPLE PHOTO */
+
+.fun-facts-photo {
+  width: 100%;
+  max-width: 480px;
+  margin: 18px auto;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  padding: 5px;
+  background: var(--paper);
+}
+
+.fun-facts-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
