@@ -3454,3 +3454,10 @@ img {
   }
 
 }
+
+/* PAGE 2 — BOTTOM CAPTION */
+#page2 .page-bottom-line {
+  font-size: 10px !important;
+  white-space: nowrap;
+  letter-spacing: 0.5px;
+}
