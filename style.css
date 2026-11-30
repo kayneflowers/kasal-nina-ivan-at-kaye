@@ -3763,3 +3763,42 @@ img {
     max-height: 420px !important;
   }
 }
+
+/* =====================================
+   PAGE 6 — COMPACT FIND-A-WORD HEADER
+===================================== */
+
+/* Bawasan ang space sa itaas ng header */
+#page6 .find-word-section {
+  margin: 8px auto !important;
+  padding: 8px 13px 22px !important;
+}
+
+/* KASAL */
+#page6 .game-title {
+  margin: 0 !important;
+  line-height: 1.05 !important;
+}
+
+/* Find-a-Word! */
+#page6 .find-word-section .script-headline {
+  margin: 0 0 14px !important;
+  line-height: 1.1 !important;
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+  #page6 .find-word-section {
+    margin: 5px auto !important;
+    padding: 5px 13px 18px !important;
+  }
+
+  #page6 .game-title {
+    margin: 0 !important;
+  }
+
+  #page6 .find-word-section .script-headline {
+    margin: 0 0 12px !important;
+  }
+}
+
