@@ -3715,3 +3715,18 @@ img {
     line-height: 1.8 !important;
   }
 }
+
+/* =====================================
+   PAGE 5 — REMOVE EXTRA DECORATIVE LINES
+===================================== */
+
+/* Remove double lines */
+#page5 .double-line {
+  display: none !important;
+}
+
+/* Remove single lines around Ibang Detalye */
+#page5 .attire-header {
+  border-top: none !important;
+  border-bottom: none !important;
+}
