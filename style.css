@@ -4143,4 +4143,24 @@ img {
   }
 }
 
+/* =====================================
+   PAGE 7 — REMOVE EXTRA DECORATIVE LINES
+   KEEP ONLY THE PAPER TOP LINE
+===================================== */
 
+/* Alisin ang double lines at thin lines */
+#page7 .double-line,
+#page7 .thin-line {
+  display: none !important;
+}
+
+/* Alisin ang top at bottom borders ng photo sharing section */
+#page7 .newspaper-photo-sharing {
+  border-top: none !important;
+  border-bottom: none !important;
+}
+
+/* Panatilihin ang unang linya sa ilalim ng date and location */
+#page7 .paper-top {
+  border-bottom: 1px solid var(--ink) !important;
+}
