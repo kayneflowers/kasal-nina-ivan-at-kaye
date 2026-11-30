@@ -3848,7 +3848,7 @@ img {
   color: #17120f !important;
   font-family: "Ballet", cursive !important;
   font-size: clamp(43px, 9vw, 62px) !important;
-  font-weight: 700 !important;
+  font-weight: 500 !important;
   -webkit-text-stroke: 0.6px #17120f;
   line-height: 1 !important;
   text-align: center;
@@ -3861,7 +3861,7 @@ img {
   width: 100%;
   max-width: 100%;
   margin: 12px auto 18px !important;
-  font-size: 8px !important;
+  font-size: 10px !important;
   line-height: 1.5 !important;
   text-align: center;
 }
