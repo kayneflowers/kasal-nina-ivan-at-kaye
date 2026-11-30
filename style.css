@@ -4343,3 +4343,22 @@ img {
     font-size: 18px !important;
   }
 }
+
+/* =====================================
+   PAGE 9 — TIGHTER THANK YOU HEADING SPACING
+===================================== */
+
+#page9 .thank-you-section {
+  padding-top: 16px !important;
+}
+
+#page9 .thank-you-section h3:first-child {
+  margin-top: 0 !important;
+  margin-bottom: 8px !important;
+}
+
+#page9 .thank-you-section h4 {
+  margin-top: 0 !important;
+  margin-bottom: 12px !important;
+  line-height: 1.3 !important;
+}
