@@ -3854,3 +3854,13 @@ img {
   text-align: center;
 }
 
+/* PAGE 6 — WORD INSTRUCTION: 2 LINES */
+
+#page6 .word-instruction {
+  width: 100%;
+  max-width: 100%;
+  margin: 12px auto 18px !important;
+  font-size: 12px !important;
+  line-height: 1.5 !important;
+  text-align: center;
+}
