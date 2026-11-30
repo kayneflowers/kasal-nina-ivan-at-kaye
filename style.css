@@ -4772,3 +4772,15 @@ img {
     margin: 25px auto 24px !important;
   }
 }
+
+
+/* PAGE 11 — MORE SPACE BELOW RESORT QR BUTTON */
+
+#page11 .location-section > .location-block:last-of-type .location-download-button {
+  margin-bottom: 22px !important;
+}
+
+#page11.paper-page {
+  padding-bottom: 28px !important;
+}
+
