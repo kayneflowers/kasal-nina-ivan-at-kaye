@@ -4304,3 +4304,21 @@ img {
     font-size: 25px;
   }
 }
+
+/* PAGE 9 — DECORATIVE THANK YOU SUBHEADING */
+
+#page9 .thank-you-section h4 {
+  font-family: "Cormorant Garamond", serif !important;
+  font-size: 34px !important;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.4;
+  text-align: center;
+  color: var(--rust);
+}
+
+@media (max-width: 650px) {
+  #page9 .thank-you-section h4 {
+    font-size: 29px !important;
+  }
+}
