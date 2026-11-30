@@ -3822,3 +3822,32 @@ img {
 #page6 .find-word-section {
   padding-top: 10px !important;
 }
+
+/* =====================================
+   PAGE 6 — KASAL FIND-A-WORD
+   REFERENCE TYPOGRAPHY
+===================================== */
+
+/* KASAL — BOLD NEWSPAPER FONT */
+#page6 .game-title {
+  margin: 0 !important;
+  color: #17120f !important;
+  font-family: "Anton", sans-serif !important;
+  font-size: clamp(58px, 12vw, 82px) !important;
+  font-weight: 400 !important;
+  letter-spacing: 1px !important;
+  line-height: 0.95 !important;
+}
+
+/* FIND-A-WORD — SCRIPT FONT */
+#page6 .find-word-section .script-headline {
+  position: relative;
+  z-index: 1;
+  margin: -10px 0 20px !important;
+  color: #17120f !important;
+  font-family: "Ballet", cursive !important;
+  font-size: clamp(43px, 9vw, 62px) !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+  text-align: center;
+}
