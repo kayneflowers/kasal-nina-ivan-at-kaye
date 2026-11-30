@@ -4537,3 +4537,19 @@ img {
     line-height: 1.15 !important;
   }
 }
+
+/* PAGE 11 — DOUBLE LINE BELOW TITLE */
+
+#page11 .location-title-divider {
+  display: block !important;
+  height: 3px;
+  margin: 12px auto 20px !important;
+  border-top: 3px double var(--ink);
+  border-bottom: none;
+}
+
+@media (max-width: 650px) {
+  #page11 .location-title-divider {
+    margin: 10px auto 16px !important;
+  }
+}
