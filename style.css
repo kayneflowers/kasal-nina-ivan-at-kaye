@@ -4430,3 +4430,49 @@ img {
     margin-bottom: 8px !important;
   }
 }
+
+/* =====================================
+   PAGE 10 — SIDE-BY-SIDE GIFT QR CODES
+===================================== */
+
+#page10 .gift-qr-container {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 12px !important;
+  width: 100% !important;
+  max-width: 650px !important;
+  margin: 20px auto !important;
+}
+
+#page10 .gift-qr-card {
+  min-width: 0;
+  padding: 8px !important;
+}
+
+#page10 .gift-qr-card h3 {
+  font-size: 12px !important;
+  margin: 5px 0 10px !important;
+}
+
+#page10 .gift-qr-card img {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+#page10 .gift-download-button {
+  display: block !important;
+  width: 100% !important;
+  padding: 9px 4px !important;
+  font-size: 8px !important;
+  line-height: 1.4 !important;
+}
+
+@media (max-width: 650px) {
+  #page10 .gift-qr-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+    max-width: 100% !important;
+  }
+}
