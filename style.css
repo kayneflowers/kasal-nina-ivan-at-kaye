@@ -3730,3 +3730,16 @@ img {
   border-top: none !important;
   border-bottom: none !important;
 }
+
+/* PAGE 5 — IBANG DETALYE TITLE SIZE */
+
+#page5 .attire-header h1 {
+  font-size: clamp(32px, 6vw, 54px) !important;
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+  #page5 .attire-header h1 {
+    font-size: 36px !important;
+  }
+}
