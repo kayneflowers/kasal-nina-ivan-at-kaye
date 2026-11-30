@@ -4651,3 +4651,26 @@ img {
     font-size: 11px !important;
   }
 }
+
+/* PAGE 11 — COMPACT MAP QR DOWNLOAD BUTTONS */
+
+#page11 .location-download-button {
+  display: block !important;
+  width: 75% !important;
+  max-width: 340px !important;
+  padding: 9px 10px !important;
+  margin: 18px auto !important;
+  font-size: 11px !important;
+  line-height: 1.3 !important;
+  white-space: nowrap !important;
+  text-align: center !important;
+}
+
+@media (max-width: 650px) {
+  #page11 .location-download-button {
+    width: 75% !important;
+    max-width: 300px !important;
+    padding: 9px 6px !important;
+    font-size: 10px !important;
+  }
+}
