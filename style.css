@@ -4181,12 +4181,14 @@ img {
   }
 }
 
-/* PAGE 7 — FINAL TOP SPACING ADJUSTMENT */
+/* =====================================
+   PAGE 7 — BALANCED TOP SPACING
+===================================== */
 
 @media (max-width: 650px) {
   #page7 .newspaper-photo-sharing {
-    margin-top: -8px !important;
-    padding-top: 0 !important;
+    margin-top: 8px !important;
+    padding-top: 10px !important;
   }
 
   #page7 .photo-sharing-content {
@@ -4195,5 +4197,6 @@ img {
 
   #page7 .photo-sharing-text h2 {
     margin-top: 0 !important;
+    margin-bottom: 12px !important;
   }
 }
