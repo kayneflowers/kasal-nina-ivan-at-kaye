@@ -4279,30 +4279,34 @@ img {
 ===================================== */
 
 /* Clean and readable main heading */
-#page9 .thank-you-section h2 {
+#page9 .thank-you-section h3 {
   font-family: "Montserrat", sans-serif;
-  font-size: 25px;
+  font-size: 23px;
   font-weight: 600;
   line-height: 1.4;
   text-align: center;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.4px;
+  color: var(--brown);
 }
 
 /* Decorative vintage subheading */
-#page9 .thank-you-section h3 {
+#page9 .thank-you-section h4 {
   font-family: "EngraversOldEnglish", serif;
   font-size: 32px;
   font-weight: normal;
   line-height: 1.5;
   text-align: center;
+  color: var(--rust);
 }
 
 @media (max-width: 650px) {
-  #page9 .thank-you-section h2 {
-    font-size: 19px;
+  #page9 .thank-you-section h3 {
+    font-size: 17px;
+    line-height: 1.5;
   }
 
-  #page9 .thank-you-section h3 {
+  #page9 .thank-you-section h4 {
     font-size: 27px;
+    line-height: 1.5;
   }
 }
