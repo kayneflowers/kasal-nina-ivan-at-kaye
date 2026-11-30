@@ -3816,3 +3816,9 @@ img {
   margin-top: 0 !important;
   padding-top: 0 !important;
 }
+
+/* PAGE 6 — SLIGHTLY MORE SPACE BEFORE TITLE */
+
+#page6 .find-word-section {
+  padding-top: 8px !important;
+}
