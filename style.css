@@ -3976,19 +3976,25 @@ img {
 }
 
 /* =====================================
-   PAGE 6 — WORD LIST & BONUS HEADINGS
+   PAGE 6 — MATCHING HEADING FONT SIZES
 ===================================== */
 
 #page6 .word-list-heading,
 #page6 .bonus-question h3 {
-  font-size: 24px !important;
+  font-size: 18px !important;
   line-height: 1.3 !important;
+  font-weight: 700;
+}
+
+/* KEEP WORD LIST HEADING IN ONE LINE */
+#page6 .word-list-heading {
+  white-space: nowrap !important;
 }
 
 /* MOBILE */
 @media (max-width: 650px) {
   #page6 .word-list-heading,
   #page6 .bonus-question h3 {
-    font-size: 21px !important;
+    font-size: 18px !important;
   }
 }
