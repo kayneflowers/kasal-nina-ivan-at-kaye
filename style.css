@@ -4028,3 +4028,9 @@ img {
   margin: 0 !important;
   padding: 0 !important;
 }
+
+/* PAGE 6 — TIGHTER HEADING TO WORD LIST */
+
+#page6 .word-puzzle-info .word-list-heading + .word-list {
+  margin-top: -18px !important;
+}
