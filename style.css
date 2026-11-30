@@ -4052,18 +4052,14 @@ img {
 }
 
 /* =====================================
-   PAGE 6 — WORD LIST ALIGNMENT FIX
+   PAGE 6 — WORD LIST FINAL SPACING FIX
 ===================================== */
-
-#page6 .word-puzzle-info {
-  overflow: hidden;
-}
 
 #page6 .word-puzzle-info h3.word-list-heading {
   display: block !important;
-  position: relative !important;
-  margin: 0 0 18px !important;
-  padding: 0 !important;
+  position: static !important;
+  margin: 0 !important;
+  padding: 0 0 25px !important;
   line-height: 1.4 !important;
   text-align: center !important;
 }
@@ -4071,13 +4067,16 @@ img {
 #page6 .word-puzzle-info .word-list {
   display: grid !important;
   grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  align-items: start !important;
   gap: 8px 12px !important;
   margin: 0 !important;
   padding: 0 !important;
 }
 
 #page6 .word-puzzle-info .word-list ul {
-  display: block !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
   margin: 0 !important;
   padding: 0 !important;
   list-style: none !important;
@@ -4085,6 +4084,7 @@ img {
 
 #page6 .word-puzzle-info .word-list li {
   display: block !important;
+  position: static !important;
   margin: 0 !important;
   padding: 6px 2px !important;
   list-style: none !important;
@@ -4092,5 +4092,5 @@ img {
 }
 
 #page6 .word-puzzle-info .word-list li::marker {
-  content: "" !important;
+  content: none !important;
 }
