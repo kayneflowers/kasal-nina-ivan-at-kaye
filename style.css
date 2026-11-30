@@ -3876,10 +3876,10 @@ img {
   margin-top: 0 !important;
 }
 
-/* PAGE 6 — TIGHTER TITLE TO INSTRUCTION SPACING */
+/* PAGE 6 — BALANCED TITLE TO INSTRUCTION SPACING */
 
 #page6 .find-word-section .script-headline {
-  margin-bottom: -8px !important;
+  margin-bottom: 10px !important;
 }
 
 #page6 .word-instruction {
