@@ -3994,3 +3994,18 @@ img {
     font-size: 14px !important;
   }
 }
+
+/* PAGE 6 — REDUCE SPACE BELOW WORD LIST HEADING */
+
+#page6 .word-list-heading {
+  margin-bottom: 5px !important;
+}
+
+#page6 .word-list {
+  margin-top: 0 !important;
+}
+
+#page6 .word-list ul {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
