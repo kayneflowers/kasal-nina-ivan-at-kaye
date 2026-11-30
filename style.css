@@ -4585,3 +4585,14 @@ img {
   white-space: nowrap !important;
   text-align: center;
 }
+
+/* PAGE 11 — SMALLER CHURCH PHOTO */
+
+#page11 .location-main-photo {
+  display: block;
+  width: 85% !important;
+  max-width: 500px !important;
+  height: auto !important;
+  margin: 0 auto !important;
+  object-fit: contain;
+}
