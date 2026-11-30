@@ -4009,3 +4009,22 @@ img {
   margin-top: 0 !important;
   margin-bottom: 0 !important;
 }
+
+/* PAGE 6 — MINIMAL SPACE BELOW WORD LIST HEADING */
+
+#page6 .word-puzzle-info h3.word-list-heading {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+#page6 .word-puzzle-info .word-list {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+  gap: 8px !important;
+}
+
+#page6 .word-puzzle-info .word-list ul {
+  margin: 0 !important;
+  padding: 0 !important;
+}
