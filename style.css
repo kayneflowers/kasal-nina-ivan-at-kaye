@@ -4362,3 +4362,15 @@ img {
   margin-bottom: 12px !important;
   line-height: 1.3 !important;
 }
+
+/* PAGE 9 — SMALLER NAGMAMAHAL */
+
+#page9 .signature-greeting {
+  font-size: 17px !important;
+}
+
+@media (max-width: 650px) {
+  #page9 .signature-greeting {
+    font-size: 17px !important;
+  }
+}
