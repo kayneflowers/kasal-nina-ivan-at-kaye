@@ -4784,3 +4784,8 @@ img {
   padding-bottom: 28px !important;
 }
 
+/* PAGE 12 — REMOVE DOUBLE LINE BEFORE COUPLE NAMES */
+
+#page12 .paper-top + .double-line {
+  display: none !important;
+}
