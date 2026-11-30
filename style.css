@@ -4789,3 +4789,21 @@ img {
 #page12 .paper-top + .double-line {
   display: none !important;
 }
+
+.page12-footer {
+  width: 100%;
+  text-align: center;
+  margin-top: 18px;
+  padding: 0 5px 5px;
+}
+
+.page12-footer p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  line-height: 1.5;
+  color: var(--brown);
+  text-align: center;
+  margin: 0;
+}
