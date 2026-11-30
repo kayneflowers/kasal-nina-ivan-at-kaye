@@ -3875,3 +3875,13 @@ img {
 #page6 .word-instruction {
   margin-top: 0 !important;
 }
+
+/* PAGE 6 — TIGHTER TITLE TO INSTRUCTION SPACING */
+
+#page6 .find-word-section .script-headline {
+  margin-bottom: -8px !important;
+}
+
+#page6 .word-instruction {
+  margin-top: 0 !important;
+}
