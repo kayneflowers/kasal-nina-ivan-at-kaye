@@ -4833,3 +4833,36 @@ img {
   border-top: none !important;
   border-bottom: 1px solid var(--brown) !important;
 }
+
+/* =====================================
+   PAGE 12 — FINAL MESSAGE CLEAN LINES
+===================================== */
+
+/* Alisin ang unang double line */
+#page12 .final-message {
+  border-top: none !important;
+  border-bottom: none !important;
+}
+
+/* Footer divider — single line */
+#page12 .page12-footer {
+  width: 100% !important;
+  margin-top: 18px !important;
+  padding: 15px 5px 5px !important;
+  border-top: 1px solid var(--brown) !important;
+  text-align: center !important;
+}
+
+/* Footer text */
+#page12 .page12-footer p {
+  margin: 0 !important;
+  padding: 0 !important;
+  color: var(--brown) !important;
+  font-family: "Montserrat", sans-serif !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1px !important;
+  line-height: 1.5 !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+}
