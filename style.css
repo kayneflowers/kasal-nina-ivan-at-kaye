@@ -4325,12 +4325,12 @@ img {
 
 /* =====================================
    PAGE 9 — HABAMBUHAY NA PASASALAMAT
-   SMALLER FONT SIZE
+   SLIGHTLY LARGER FONT SIZE
 ===================================== */
 
 #page9 .thank-you-section h4 {
   font-family: "Cormorant Garamond", serif !important;
-  font-size: 20px !important;
+  font-size: 21px !important;
   font-weight: 600;
   font-style: italic;
   line-height: 1.4;
@@ -4340,6 +4340,6 @@ img {
 
 @media (max-width: 650px) {
   #page9 .thank-you-section h4 {
-    font-size: 16px !important;
+    font-size: 18px !important;
   }
 }
