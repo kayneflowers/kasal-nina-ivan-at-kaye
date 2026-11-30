@@ -4414,3 +4414,19 @@ img {
 #page9 .thank-you-section .signature {
   text-align: left !important;
 }
+
+/* =====================================
+   PAGE 10 — TIGHTER GIFT HEADING SPACING
+===================================== */
+
+#page10 .gift-section h2 {
+  margin-top: 5px !important;
+  margin-bottom: 8px !important;
+}
+
+@media (max-width: 650px) {
+  #page10 .gift-section h2 {
+    margin-top: 5px !important;
+    margin-bottom: 8px !important;
+  }
+}
