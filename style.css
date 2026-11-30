@@ -3865,3 +3865,13 @@ img {
   line-height: 1.5 !important;
   text-align: center;
 }
+
+/* PAGE 6 — REDUCE SPACE BELOW FIND-A-WORD */
+
+#page6 .find-word-section .script-headline {
+  margin-bottom: 5px !important;
+}
+
+#page6 .word-instruction {
+  margin-top: 0 !important;
+}
