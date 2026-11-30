@@ -3899,7 +3899,7 @@ img {
 }
 
 /* =====================================
-   PAGE 6 — CLOSER WORD LIST BOX
+   PAGE 6 — FINAL WORD LIST SPACING
 ===================================== */
 
 @media (max-width: 650px) {
@@ -3908,10 +3908,10 @@ img {
   }
 
   #page6 .word-progress {
-    margin-bottom: 0 !important;
+    margin: 12px 0 0 !important;
   }
 
   #page6 .word-puzzle-info {
-    margin-top: -25px !important;
+    margin-top: -45px !important;
   }
 }
