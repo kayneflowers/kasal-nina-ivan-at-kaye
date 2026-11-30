@@ -3897,3 +3897,21 @@ img {
 #page6 .word-puzzle-info {
   margin-top: 0 !important;
 }
+
+/* =====================================
+   PAGE 6 — CLOSER WORD LIST BOX
+===================================== */
+
+@media (max-width: 650px) {
+  #page6 .word-puzzle-layout {
+    row-gap: 0 !important;
+  }
+
+  #page6 .word-progress {
+    margin-bottom: 0 !important;
+  }
+
+  #page6 .word-puzzle-info {
+    margin-top: -25px !important;
+  }
+}
