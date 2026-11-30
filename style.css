@@ -4573,3 +4573,15 @@ img {
   letter-spacing: 0.2px !important;
   line-height: 1.5 !important;
 }
+
+/* PAGE 11 — VENUE NAMES: ONE LINE */
+
+#page11 .location-block h4 {
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: clamp(14px, 3.5vw, 18px) !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.4 !important;
+  white-space: nowrap !important;
+  text-align: center;
+}
