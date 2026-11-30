@@ -4165,20 +4165,24 @@ img {
   margin-top: 5px !important;
 }
 
-/* PAGE 6 — MOVE PUZZLE MESSAGE CLOSER TO BUTTON */
+/* PAGE 6 — TIGHTER SPACE BELOW CHECK ANSWER BUTTON */
+
+#page6 .bonus-question {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+#page6 .bonus-check-button {
+  margin-bottom: 0 !important;
+}
 
 #page6 .puzzle-message {
-  position: relative !important;
-  top: -55px !important;
   min-height: 0 !important;
-  margin: 0 0 -55px !important;
+  margin: 0 !important;
   padding: 0 !important;
   line-height: 1.4 !important;
 }
 
-@media (max-width: 650px) {
-  #page6 .puzzle-message {
-    top: -55px !important;
-    margin-bottom: -55px !important;
-  }
+#page6 .bonus-question + .puzzle-message {
+  margin-top: 5px !important;
 }
