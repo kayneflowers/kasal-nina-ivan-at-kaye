@@ -4127,3 +4127,18 @@ img {
     line-height: 1.6 !important;
   }
 }
+
+/* PAGE 6 — REDUCE SPACE BEFORE PUZZLE MESSAGE */
+
+#page6 .puzzle-message {
+  min-height: 0 !important;
+  margin: 8px 0 0 !important;
+  padding: 0 !important;
+  line-height: 1.5 !important;
+}
+
+@media (max-width: 650px) {
+  #page6 .puzzle-message {
+    margin-top: 6px !important;
+  }
+}
