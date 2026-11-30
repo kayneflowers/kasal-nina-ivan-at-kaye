@@ -4164,3 +4164,8 @@ img {
 #page7 .paper-top {
   border-bottom: 1px solid var(--ink) !important;
 }
+
+/* PAGE 7 — REDUCE SPACE BEFORE HEADING */
+#page7 .photo-sharing-text h2 {
+  margin-top: 15px !important;
+}
