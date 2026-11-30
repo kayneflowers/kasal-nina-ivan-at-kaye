@@ -3802,3 +3802,10 @@ img {
   }
 }
 
+/* =====================================
+   PAGE 6 — REMOVE EXTRA SPACE ABOVE TITLE
+===================================== */
+
+#page6 .word-puzzle-layout {
+  margin-top: 0 !important;
+}
