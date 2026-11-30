@@ -4596,3 +4596,13 @@ img {
   margin: 0 auto !important;
   object-fit: contain;
 }
+
+/* PAGE 11 — REDUCE SPACE AFTER RESORT MAP QR BUTTON */
+
+#page11 .page-content {
+  padding-bottom: 20px !important;
+}
+
+#page11 .location-download-button {
+  margin-bottom: 0 !important;
+}
