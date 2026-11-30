@@ -3809,3 +3809,10 @@ img {
 #page6 .word-puzzle-layout {
   margin-top: 0 !important;
 }
+
+/* PAGE 6 — FINAL TOP SPACING */
+
+#page6 .find-word-section {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
