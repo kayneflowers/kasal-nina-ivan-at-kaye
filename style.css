@@ -3899,12 +3899,12 @@ img {
 }
 
 /* =====================================
-   PAGE 6 — FINAL WORD LIST SPACING
+   PAGE 6 — WORD LIST SPACING FIX
 ===================================== */
 
 @media (max-width: 650px) {
   #page6 .word-puzzle-layout {
-    row-gap: 0 !important;
+    row-gap: 8px !important;
   }
 
   #page6 .word-progress {
@@ -3912,6 +3912,6 @@ img {
   }
 
   #page6 .word-puzzle-info {
-    margin-top: -45px !important;
+    margin-top: 0 !important;
   }
 }
