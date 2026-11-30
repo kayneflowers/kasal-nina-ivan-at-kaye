@@ -4142,3 +4142,25 @@ img {
     margin-top: 6px !important;
   }
 }
+
+/* PAGE 6 — TIGHTER SPACE BELOW CHECK ANSWER BUTTON */
+
+#page6 .bonus-question {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+#page6 .bonus-check-button {
+  margin-bottom: 0 !important;
+}
+
+#page6 .puzzle-message {
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.4 !important;
+}
+
+#page6 .bonus-question + .puzzle-message {
+  margin-top: 5px !important;
+}
