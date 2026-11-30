@@ -3915,3 +3915,47 @@ img {
     margin-top: 0 !important;
   }
 }
+
+/* =====================================
+   PAGE 6 — FIX WORD GRID OVERLAP
+===================================== */
+
+@media (max-width: 650px) {
+
+  #page6 .word-puzzle-layout {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 12px !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  #page6 .word-grid-container {
+    display: flow-root !important;
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+  }
+
+  #page6 .interactive-word-grid {
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  #page6 .word-progress {
+    position: relative !important;
+    margin: 12px 0 0 !important;
+  }
+
+  #page6 .word-puzzle-info {
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    clear: both !important;
+  }
+}
