@@ -4908,10 +4908,12 @@ img {
 #page12 .film-strip-group img {
   width: 105px;
   height: 75px;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
   flex-shrink: 0;
   border: 2px solid #fffaf0;
   display: block;
+  background: #30251e;
 }
 
 /* FILM PERFORATIONS */
