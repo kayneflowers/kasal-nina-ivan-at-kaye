@@ -4826,3 +4826,10 @@ img {
   white-space: nowrap !important;
   margin: 0 !important;
 }
+
+/* PAGE 12 - FINAL MESSAGE LINE ADJUSTMENTS */
+
+#page12 .final-message {
+  border-top: none !important;
+  border-bottom: 1px solid var(--brown) !important;
+}
