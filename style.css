@@ -3959,3 +3959,18 @@ img {
     clear: both !important;
   }
 }
+
+/* PAGE 6 — RESTORE PUZZLE GRID SIZE */
+
+@media (max-width: 650px) {
+  #page6 .interactive-word-grid {
+    width: 100% !important;
+    max-width: 440px !important;
+    gap: 3px !important;
+    margin: 0 auto !important;
+  }
+
+  #page6 .puzzle-cell {
+    font-size: clamp(9px, 3.2vw, 14px) !important;
+  }
+}
