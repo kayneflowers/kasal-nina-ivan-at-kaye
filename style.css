@@ -4689,3 +4689,32 @@ img {
 #page11 .location-download-button {
   margin-bottom: 0 !important;
 }
+
+/* =====================================
+   PAGE 11 — REDUCE EMPTY SPACE AT BOTTOM
+===================================== */
+
+#page11.paper-page {
+  height: auto !important;
+  min-height: 0 !important;
+  padding-bottom: 8px !important;
+}
+
+#page11 .page-content {
+  height: auto !important;
+  min-height: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+#page11 .location-section {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+#page11 .location-block:last-child {
+  margin-bottom: 0 !important;
+}
+
+#page11 .location-download-button:last-child {
+  margin-bottom: 0 !important;
+}
