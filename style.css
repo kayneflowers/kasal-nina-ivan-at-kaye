@@ -4274,39 +4274,33 @@ img {
   }
 }
 
-/* =====================================
-   PAGE 9 — THANK YOU HEADING FONTS
-===================================== */
+/* PAGE 9 — THANK YOU HEADINGS */
 
 /* Clean and readable main heading */
-#page9 .thank-you-section h3 {
-  font-family: "Montserrat", sans-serif;
-  font-size: 23px;
-  font-weight: 600;
-  line-height: 1.4;
+#page9 .thank-you-section h3:first-child {
+  font-family: "Montserrat", sans-serif !important;
+  font-size: 23px !important;
+  font-weight: 600 !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0.3px;
   text-align: center;
-  letter-spacing: 0.4px;
   color: var(--brown);
 }
 
 /* Decorative vintage subheading */
 #page9 .thank-you-section h4 {
-  font-family: "EngraversOldEnglish", serif;
-  font-size: 32px;
+  font-family: "EngraversOldEnglish", serif !important;
+  font-size: 30px;
   font-weight: normal;
-  line-height: 1.5;
   text-align: center;
-  color: var(--rust);
 }
 
 @media (max-width: 650px) {
-  #page9 .thank-you-section h3 {
-    font-size: 17px;
-    line-height: 1.5;
+  #page9 .thank-you-section h3:first-child {
+    font-size: 17px !important;
   }
 
   #page9 .thank-you-section h4 {
-    font-size: 27px;
-    line-height: 1.5;
+    font-size: 25px;
   }
 }
