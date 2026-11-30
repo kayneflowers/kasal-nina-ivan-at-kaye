@@ -4513,7 +4513,7 @@ img {
 
 #page11 .location-section {
   margin-top: 0 !important;
-  padding-top: 16px !important;
+  padding-top: 20px !important;
 }
 
 #page11 .location-section > h2 {
@@ -4526,7 +4526,7 @@ img {
 @media (max-width: 650px) {
   #page11 .location-section {
     margin-top: 0 !important;
-    padding-top: 12px !important;
+    padding-top: 16px !important;
   }
 
   #page11 .location-section > h2 {
