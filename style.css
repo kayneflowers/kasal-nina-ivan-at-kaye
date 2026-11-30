@@ -4165,7 +4165,18 @@ img {
   border-bottom: 1px solid var(--ink) !important;
 }
 
-/* PAGE 7 — REDUCE SPACE BEFORE HEADING */
-#page7 .photo-sharing-text h2 {
-  margin-top: 15px !important;
+/* =====================================
+   PAGE 7 — TIGHTER SPACE ABOVE HEADING
+===================================== */
+
+@media (max-width: 650px) {
+  #page7 .newspaper-photo-sharing {
+    margin-top: 8px !important;
+    padding-top: 8px !important;
+  }
+
+  #page7 .photo-sharing-text h2 {
+    margin-top: 0 !important;
+    margin-bottom: 12px !important;
+  }
 }
