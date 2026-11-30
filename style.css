@@ -3743,3 +3743,23 @@ img {
     font-size: 30px !important;
   }
 }
+
+/* =====================================
+   PAGE 5 — SMALLER ATTIRE REFERENCE IMAGE
+===================================== */
+
+#page5 .attire-reference-image {
+  width: 85% !important;
+  height: auto !important;
+  max-height: 520px !important;
+  object-fit: contain !important;
+  display: block;
+  margin: 0 auto;
+}
+
+@media (max-width: 650px) {
+  #page5 .attire-reference-image {
+    width: 85% !important;
+    max-height: 420px !important;
+  }
+}
