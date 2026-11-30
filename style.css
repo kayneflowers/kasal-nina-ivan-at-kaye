@@ -4590,8 +4590,8 @@ img {
 
 #page11 .location-main-photo {
   display: block;
-  width: 78% !important;
-  max-width: 460px !important;
+  width: 68% !important;
+  max-width: 400px !important;
   height: auto !important;
   margin: 0 auto !important;
   object-fit: contain;
