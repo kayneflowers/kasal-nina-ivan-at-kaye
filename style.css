@@ -4374,3 +4374,23 @@ img {
     font-size: 17px !important;
   }
 }
+
+/* PAGE 9 — SIGNATURE FONT SIZE ADJUSTMENT */
+
+#page9 .signature-greeting {
+  font-size: 16px !important;
+}
+
+#page9 .signature-names {
+  font-size: 20px !important;
+}
+
+@media (max-width: 650px) {
+  #page9 .signature-greeting {
+    font-size: 16px !important;
+  }
+
+  #page9 .signature-names {
+    font-size: 18px !important;
+  }
+}
