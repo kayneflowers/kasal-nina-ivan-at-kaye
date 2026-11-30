@@ -4322,3 +4322,15 @@ img {
     font-size: 29px !important;
   }
 }
+
+/* PAGE 9 — SMALLER HABAMBUHAY HEADING */
+
+#page9 .thank-you-section h4 {
+  font-size: 29px !important;
+}
+
+@media (max-width: 650px) {
+  #page9 .thank-you-section h4 {
+    font-size: 25px !important;
+  }
+}
