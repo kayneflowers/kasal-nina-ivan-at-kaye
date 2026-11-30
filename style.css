@@ -4394,3 +4394,9 @@ img {
     font-size: 18px !important;
   }
 }
+
+/* PAGE 9 — REDUCE SPACE BEFORE SIGNATURE */
+
+#page9 .thank-you-section .signature {
+  margin-top: 14px !important;
+}
