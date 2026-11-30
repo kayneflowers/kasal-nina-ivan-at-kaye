@@ -4180,3 +4180,20 @@ img {
     margin-bottom: 12px !important;
   }
 }
+
+/* PAGE 7 — FINAL TOP SPACING ADJUSTMENT */
+
+@media (max-width: 650px) {
+  #page7 .newspaper-photo-sharing {
+    margin-top: -8px !important;
+    padding-top: 0 !important;
+  }
+
+  #page7 .photo-sharing-content {
+    gap: 12px !important;
+  }
+
+  #page7 .photo-sharing-text h2 {
+    margin-top: 0 !important;
+  }
+}
