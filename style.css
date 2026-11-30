@@ -4807,3 +4807,22 @@ img {
   text-align: center;
   margin: 0;
 }
+
+.page12-footer {
+  width: 100% !important;
+  text-align: center !important;
+  margin-top: 18px !important;
+  padding: 0 5px 5px !important;
+}
+
+.page12-footer p {
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1px !important;
+  line-height: 1.5 !important;
+  color: var(--brown) !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+  margin: 0 !important;
+}
