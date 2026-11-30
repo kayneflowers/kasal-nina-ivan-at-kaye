@@ -4400,3 +4400,17 @@ img {
 #page9 .thank-you-section .signature {
   margin-top: 14px !important;
 }
+
+/* =====================================
+   PAGE 9 — LEFT ALIGN TEXT AND SIGNATURE
+===================================== */
+
+/* TWO THANK YOU PARAGRAPHS */
+#page9 .thank-you-section p:not(.signature) {
+  text-align: left !important;
+}
+
+/* SIGNATURE */
+#page9 .thank-you-section .signature {
+  text-align: left !important;
+}
