@@ -4674,3 +4674,18 @@ img {
     font-size: 10px !important;
   }
 }
+
+/* PAGE 11 — REDUCE BOTTOM SPACE */
+
+#page11 .page-content {
+  padding-bottom: 15px !important;
+}
+
+#page11 .location-section {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+#page11 .location-download-button {
+  margin-bottom: 0 !important;
+}
