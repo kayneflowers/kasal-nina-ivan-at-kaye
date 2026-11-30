@@ -4246,3 +4246,30 @@ img {
   color: var(--brown) !important;
   text-align: center !important;
 }
+
+/* =====================================
+   PAGE 8 — RSVP HEADING ADJUSTMENTS
+===================================== */
+
+/* Center RSVP section title */
+#page8 .page-section-label {
+  text-align: center;
+}
+
+/* Main RSVP question */
+#page8 .rsvp-section h3 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+  white-space: nowrap;
+  color: var(--brown);
+  margin: 20px 0;
+}
+
+@media (max-width: 650px) {
+  #page8 .rsvp-section h3 {
+    font-size: 19px;
+  }
+}
