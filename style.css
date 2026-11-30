@@ -4111,3 +4111,19 @@ img {
     line-height: 1.6 !important;
   }
 }
+
+/* PAGE 6 — BONUS QUESTION SMALLER FONT */
+
+#page6 .bonus-question p {
+  font-size: 15px !important;
+  line-height: 1.6 !important;
+  margin: 12px 0 18px !important;
+  text-align: center !important;
+}
+
+@media (max-width: 650px) {
+  #page6 .bonus-question p {
+    font-size: 13px !important;
+    line-height: 1.6 !important;
+  }
+}
