@@ -3885,3 +3885,9 @@ img {
 #page6 .word-instruction {
   margin-top: 0 !important;
 }
+
+/* PAGE 6 — REDUCE SPACE BEFORE WORD LIST BOX */
+
+#page6 .word-puzzle-info {
+  margin-top: 10px !important;
+}
