@@ -4617,3 +4617,16 @@ img {
   margin: 20px auto 0 !important;
   object-fit: contain !important;
 }
+
+/* PAGE 11 — SPACE BETWEEN CHURCH PHOTO AND QR */
+
+#page11 .location-block a:has(img.location-qr) {
+  display: block !important;
+  width: fit-content;
+  margin: 20px auto 0 !important;
+}
+
+#page11 img.location-qr {
+  display: block !important;
+  margin: 0 auto !important;
+}
