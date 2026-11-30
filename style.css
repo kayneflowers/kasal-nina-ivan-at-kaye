@@ -4476,3 +4476,32 @@ img {
     max-width: 100% !important;
   }
 }
+
+/* =====================================
+   PAGE 11 — TIGHTER SPACING
+   MGA LUGAR NG PAGDIRIWANG
+===================================== */
+
+#page11 .location-section {
+  margin-top: 8px !important;
+  padding-top: 8px !important;
+}
+
+#page11 .location-section h2 {
+  margin-top: 5px !important;
+  margin-bottom: 12px !important;
+  line-height: 1.2 !important;
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+  #page11 .location-section {
+    margin-top: 5px !important;
+    padding-top: 5px !important;
+  }
+
+  #page11 .location-section h2 {
+    margin-top: 3px !important;
+    margin-bottom: 10px !important;
+  }
+}
