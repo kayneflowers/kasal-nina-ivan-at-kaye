@@ -4505,3 +4505,18 @@ img {
     margin-bottom: 10px !important;
   }
 }
+
+/* =====================================
+   PAGE 11 — TITLE SPACING
+===================================== */
+
+#page11 .location-section {
+  margin-top: 0 !important;
+  padding-top: 20px !important;
+}
+
+#page11 .location-section > h2 {
+  margin-top: 0 !important;
+  margin-bottom: 24px !important;
+  line-height: 1.2 !important;
+}
