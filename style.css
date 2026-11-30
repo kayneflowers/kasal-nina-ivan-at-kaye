@@ -4718,3 +4718,57 @@ img {
 #page11 .location-download-button:last-child {
   margin-bottom: 0 !important;
 }
+
+/* =====================================
+   PAGE 11 — RECEPTION SPACING
+   ANTIPOLO BEACH RESORT
+===================================== */
+
+/* Reception heading */
+#page11 .location-section > .location-block:last-of-type > h3 {
+  margin-top: 25px !important;
+  margin-bottom: 22px !important;
+}
+
+/* Resort name */
+#page11 .location-section > .location-block:last-of-type > h4 {
+  margin-top: 18px !important;
+  margin-bottom: 12px !important;
+}
+
+/* Resort address */
+#page11 .location-section > .location-block:last-of-type > p:not(.location-map-instruction) {
+  margin: 12px auto 22px !important;
+}
+
+/* Resort carousel */
+#page11 .location-section > .location-block:last-of-type .resort-carousel {
+  margin: 30px auto 38px !important;
+}
+
+/* QR instructions */
+#page11 .location-map-instruction {
+  margin: 30px auto 28px !important;
+  line-height: 1.8 !important;
+}
+
+/* QR code */
+#page11 .location-section > .location-block:last-of-type a:has(img.location-qr) {
+  margin: 25px auto 28px !important;
+}
+
+/* Download button */
+#page11 .location-section > .location-block:last-of-type .location-download-button {
+  margin: 20px auto 15px !important;
+}
+
+/* Mobile adjustment */
+@media (max-width: 650px) {
+  #page11 .location-section > .location-block:last-of-type .resort-carousel {
+    margin: 25px auto 32px !important;
+  }
+
+  #page11 .location-map-instruction {
+    margin: 25px auto 24px !important;
+  }
+}
