@@ -4094,3 +4094,20 @@ img {
 #page6 .word-puzzle-info .word-list li::marker {
   content: none !important;
 }
+
+/* PAGE 6 — BONUS QUESTION FONT SIZE */
+
+#page6 .bonus-question p {
+  font-size: 16px !important;
+  line-height: 1.6 !important;
+  margin: 12px 0 18px !important;
+  text-align: center !important;
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+  #page6 .bonus-question p {
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+  }
+}
